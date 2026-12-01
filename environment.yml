@@ -1,0 +1,20 @@
+name: mouse-hematopoiesis
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  # Match the notebook's Python minor version and reported core packages.
+  - python=3.13
+  - scanpy=1.12
+  - anndata=0.12.19
+  - numpy=2.4.6
+  - pandas=2.2.3
+  - scikit-learn=1.6.1
+  - matplotlib=3.10.0
+  - seaborn=0.13.2
+  - leidenalg=0.12.0
+  # The notebook did not report versions for these dependencies.
+  - scipy
+  - python-igraph
+  - jupyterlab
+  - ipykernel
